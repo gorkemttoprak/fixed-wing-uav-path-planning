@@ -1,0 +1,4 @@
+scenario,route,trim,steps,length_m,radius_m,clearance_m,lower_m,upper_m,clearance_check
+Zigzag - dar gecit,borderline,0.9,64,6162.631245,63.63961,50.0,49.999801,50.000199,SINIRDA / DOGRULANAMADI
+Zigzag - genis gecit,initial,0.6,60,5841.754163,42.426407,48.98968,48.989548,48.989813,YETERSIZ
+Zigzag - genis gecit,selected,0.9,64,6162.631245,63.63961,150.0,149.999801,150.000199,DOGRULANDI

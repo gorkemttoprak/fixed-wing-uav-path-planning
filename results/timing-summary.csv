@@ -1,0 +1,9 @@
+﻿Senaryo,Algoritma,Tur_sayisi,Toplam_olcum,Turlar_arasi_medyan_ms,Tur_medyan_std_ms,En_kucuk_tur_medyani_ms,En_buyuk_tur_medyani_ms,Incelenen_hucre,Ham_rota_birim
+Engelsiz,Dijkstra,5,1000,0.6906,0.053455,0.66155,0.7946,400,38
+Engelsiz,A*,5,1000,0.082,0.005515,0.0811,0.0939,39,38
+Iki duvar,Dijkstra,5,1000,0.64255,0.043371,0.61435,0.72475,362,38
+Iki duvar,A*,5,1000,0.2744,0.073841,0.25515,0.43165,122,38
+Zigzag - dar gecit,Dijkstra,5,1000,0.6073,0.066776,0.5487,0.7171,343,64
+Zigzag - dar gecit,A*,5,1000,0.5967,0.023025,0.55785,0.61695,268,64
+Zigzag - genis gecit,Dijkstra,5,1000,0.5933,0.143879,0.57945,0.9126,349,60
+Zigzag - genis gecit,A*,5,1000,0.5831,0.046477,0.56165,0.66395,267,60
